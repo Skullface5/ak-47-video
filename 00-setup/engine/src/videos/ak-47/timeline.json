@@ -1,0 +1,240 @@
+{
+ "fps": 30,
+ "duration": 69.25,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 0.9,
+   "text": "١٩٤٧",
+   "cps": 16,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 4.0,
+   "text": "كلاشنيكوف",
+   "cps": 16,
+   "ding": true
+  },
+  "t3": {
+   "kind": "type",
+   "t": 11.2,
+   "text": "سؤال جندي",
+   "cps": 16,
+   "ding": true
+  },
+  "t4": {
+   "kind": "type",
+   "t": 15.6,
+   "text": "إيه كاي ٤٧",
+   "cps": 16,
+   "ding": true
+  },
+  "r5": {
+   "kind": "roll",
+   "t": 7.0,
+   "t2": 7.8,
+   "from": 1900,
+   "to": 1941
+  },
+  "t6": {
+   "kind": "type",
+   "t": 20.4,
+   "text": "تفكّها و تنظّفها",
+   "cps": 16,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 23.8,
+   "text": "الرملة",
+   "cps": 16,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 27.2,
+   "text": "ثلاثين طلقة",
+   "cps": 16,
+   "ding": true
+  },
+  "t9": {
+   "kind": "type",
+   "t": 31.0,
+   "text": "سبعة و ستين",
+   "cps": 16,
+   "ding": true
+  },
+  "t10": {
+   "kind": "type",
+   "t": 34.0,
+   "text": "مية مليون",
+   "cps": 16,
+   "ding": true
+  },
+  "t11": {
+   "kind": "type",
+   "t": 36.9,
+   "text": "الجيش ما اختارهاش",
+   "cps": 16,
+   "ding": true
+  },
+  "t12": {
+   "kind": "type",
+   "t": 42.2,
+   "text": "بن قردان",
+   "cps": 16,
+   "ding": true
+  },
+  "t13": {
+   "kind": "type",
+   "t": 45.8,
+   "text": "الشعانبي",
+   "cps": 16,
+   "ding": true
+  },
+  "t14": {
+   "kind": "type",
+   "t": 49.65,
+   "text": "الحدود الليبية",
+   "cps": 16,
+   "ding": true
+  },
+  "t15": {
+   "kind": "type",
+   "t": 53.8,
+   "text": "ميتين كيلومتر",
+   "cps": 16,
+   "ding": true
+  },
+  "t16": {
+   "kind": "type",
+   "t": 57.7,
+   "text": "ألفين و ستاش",
+   "cps": 16,
+   "ding": true
+  },
+  "t17": {
+   "kind": "type",
+   "t": 62.9,
+   "text": "الجبل",
+   "cps": 16,
+   "ding": true
+  },
+  "t18": {
+   "kind": "type",
+   "t": 66.6,
+   "text": "ما تتنساش",
+   "cps": 16,
+   "ding": true
+  },
+  "mk19": {
+   "kind": "hit",
+   "t": 49.8,
+   "dur": 0.4
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 0.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 3.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 7.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 10.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 15.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 19.8,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 23.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 26.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 30.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 33.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 36.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 41.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 45.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 49.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 53.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 57.1,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 62.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 66.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 7.0,
+   "name": "boom",
+   "gain": -19
+  }
+ ]
+}
